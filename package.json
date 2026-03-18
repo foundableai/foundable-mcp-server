@@ -1,0 +1,17 @@
+{
+  "name": "@foundableai/foundable-mcp-server",
+  "version": "0.1.0",
+  "description": "Foundable MCP server metadata and publishing package.",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "mcpName": "io.github.foundableai/foundable",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/foundableai/foundable-mcp-server.git"
+  },
+  "files": [
+    "README.md",
+    "server.json"
+  ]
+}
